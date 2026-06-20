@@ -160,7 +160,7 @@ If topic has no visual structure, output: NONE
 ```bash
 cd backend
 cp .env.example .env
-# Add your OPENAI_API_KEY to .env
+# Add your GROQ_API_KEY to .env
 npm install
 npm run dev
 ```
@@ -179,7 +179,7 @@ Open `http://localhost:5173` in Chrome (required for Web Speech API).
 ## Deployment
 
 - **Frontend**: Vercel — connect GitHub repo, set root to `/frontend`
-- **Backend**: Render — set root to `/backend`, add `OPENAI_API_KEY` env var
+- **Backend**: Render — set root to `/backend`, add `GROQ_API_KEY` env var
 - **CORS**: Already configured for cross-origin requests
 
 After deploying backend, set `VITE_API_URL=https://your-render-url.onrender.com/api` in Vercel env vars.
